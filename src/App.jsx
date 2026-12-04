@@ -11,6 +11,19 @@ const filters = [
   { value: 'wholesale', label: 'Wholesale · free delivery' }
 ];
 
+const fallbackProductImage = `${import.meta.env.BASE_URL}icon-512.png`;
+
+function handleProductImageError(event) {
+  const image = event.currentTarget;
+  if (image.dataset.fallbackApplied) {
+    image.hidden = true;
+    return;
+  }
+
+  image.dataset.fallbackApplied = 'true';
+  image.src = fallbackProductImage;
+}
+
 export default function App() {
   const { catalog, loading, error } = useRealtimeCatalog(supabase, { freeDeliveryOnly: false });
   const [session, setSession] = useState(null);
@@ -164,7 +177,14 @@ export default function App() {
       <main className="catalog-grid" aria-label="Marketplace products">
         {filteredCatalog.map(item => (
           <article className="product-card" key={item.id}>
-            {item.image_url && <img className="product-image" src={item.image_url} alt="" />}
+            {item.image_url && (
+              <img
+                className="product-image"
+                src={item.image_url}
+                alt=""
+                onError={handleProductImageError}
+              />
+            )}
             <div className="product-content">
               <div className="product-labels">
                 {item.is_wholesale && <span className="badge wholesale">Wholesale</span>}
