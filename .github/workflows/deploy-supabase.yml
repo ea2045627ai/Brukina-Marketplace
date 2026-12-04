@@ -20,7 +20,7 @@ jobs:
       ARKESEL_API_KEY: ${{ secrets.ARKESEL_API_KEY }}
       ARKESEL_WEBHOOK_SECRET: ${{ secrets.ARKESEL_WEBHOOK_SECRET }}
       SMS_INTERNAL_SECRET: ${{ secrets.SMS_INTERNAL_SECRET }}
-      APP_ORIGIN: https://brukina-marketplace-ttwezetyljpvtdlvgyxr.fly.dev
+      APP_ORIGIN: https://brukina-markethub.netlify.app
       ARKESEL_SENDER_ID: BrukinaHub
     steps:
       - name: Check out repository
