@@ -1,6 +1,6 @@
 {
   "packageId": "com.brukinamarketplace.twa",
-  "host": "ea2045627ai.github.io",
+  "host": "brukina-markethub.netlify.app",
   "name": "Brukina Marketplace",
   "launcherName": "BrukinaMkt",
   "applicationId": "com.brukinamarketplace.twa",
@@ -8,10 +8,10 @@
   "navigationBarColor": "#000000",
   "displayMode": "standalone",
   "orientation": "default",
-  "startUrl": "/Brukina-Marketplace/",
-  "webManifestUrl": "https://ea2045627ai.github.io/Brukina-Marketplace/manifest.webmanifest",
-  "iconUrl": "https://ea2045627ai.github.io/Brukina-Marketplace/icon-512.png",
-  "fallbackUrl": "https://ea2045627ai.github.io/Brukina-Marketplace/",
+  "startUrl": "/",
+  "webManifestUrl": "https://brukina-markethub.netlify.app/manifest.webmanifest",
+  "iconUrl": "https://brukina-markethub.netlify.app/icon-512.png",
+  "fallbackUrl": "https://brukina-markethub.netlify.app/",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
     "path": "./android.keystore",

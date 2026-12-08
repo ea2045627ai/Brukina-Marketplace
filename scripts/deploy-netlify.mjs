@@ -54,7 +54,7 @@ if (typeof siteId !== 'string' || !/^[0-9a-f-]{36}$/i.test(siteId)) {
 }
 
 console.log('Checking and building the production application...');
-for (const args of [['run', 'check'], ['run', 'build']]) {
+for (const args of [['run', 'check'], ['test'], ['run', 'build']]) {
   const result = spawnSync('npm', args, { cwd: root, stdio: 'inherit' });
   if (result.error) fail(`Could not run npm ${args.join(' ')}: ${result.error.message}`);
   if (result.status !== 0) fail(`npm ${args.join(' ')} failed.`);

@@ -31,6 +31,9 @@ jobs:
       - name: Lint JavaScript and React
         run: npm run check
 
+      - name: Run unit tests
+        run: npm test
+
       - name: Build production web assets
         run: npm run build
 

@@ -61,6 +61,7 @@ if (!usesDeployToken && !dryRun) {
 
 console.log('Checking and building the production application...');
 run('npm', ['run', 'check'], 'ESLint');
+run('npm', ['test'], 'automated tests');
 run('npm', ['run', 'build'], 'production build');
 
 for (const asset of [
